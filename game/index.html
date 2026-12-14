@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Emberfall Tactics</title>
+<style>
+  body { margin:0; background:#14100d; color:#f3e9d7;
+         font:14px/1.45 Georgia,"Times New Roman",serif;
+         display:flex; flex-direction:column; align-items:center; }
+  header { width:1180px; max-width:97vw; display:flex; justify-content:space-between;
+           align-items:baseline; padding:12px 4px 4px; }
+  h1 { margin:0; font-size:26px; letter-spacing:1px; color:#ffb454; }
+  h1 span { color:#f3e9d7; }
+  .sub { color:#b8a888; font-style:italic; }
+  #wrap { position:relative; width:1180px; max-width:97vw; }
+  canvas { width:100%; display:block; border:2px solid #4a3826; border-radius:10px;
+           background:#1d1712; cursor:pointer; }
+  #bar { width:1180px; max-width:97vw; display:flex; gap:8px; padding:10px 2px 18px;
+         align-items:center; flex-wrap:wrap; }
+  button { background:#2c2016; color:#f3e9d7; border:1px solid #6b4e2e; border-radius:8px;
+           padding:7px 14px; font:inherit; cursor:pointer; }
+  button:hover { background:#3d2c1c; }
+  button:disabled { opacity:.45; cursor:default; }
+  #hint { color:#b8a888; font-style:italic; margin-left:auto; }
+</style>
+</head>
+<body>
+<header>
+  <h1>EMBERFALL <span>TACTICS</span></h1>
+  <div class="sub">Four wardens. One ember shrine. Hold the hollow.</div>
+</header>
+<div id="wrap"><canvas id="game" width="1180" height="720"></canvas></div>
+<div id="bar">
+  <button id="endTurn" type="button">End turn (E)</button>
+  <button id="ability" type="button">Special ability (Q)</button>
+  <button id="restart" type="button">Restart map (R)</button>
+  <button id="mute" type="button">Sound: on (M)</button>
+  <span id="hint">Click a warden, then a highlighted tile. Red tiles are attack range.</span>
+</div>
+<script src="src/data.js"></script>
+<script src="src/audio.js"></script>
+<script src="src/engine.js"></script>
+<script src="src/render.js"></script>
+<script src="src/main.js"></script>
+</body>
+</html>
